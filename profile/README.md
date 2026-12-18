@@ -41,16 +41,6 @@
 - **Global Leaderboards** — Server rankings alongside a global solo ranking (**Game Kings**).
 - **PRO Customization** — Custom bot profile per server, embed footer, player-cap bypass, and custom card templates.
 
-## Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-22-111214?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Discord.js-v14-111214?style=flat-square&logo=discord&logoColor=white" alt="Discord.js" />
-  <img src="https://img.shields.io/badge/Express-4-111214?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MongoDB-Atlas-111214?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Canvas-2D-111214?style=flat-square" alt="Canvas" />
-</p>
-
 ## Links
 
 - **Website:** [vexlobot.com](https://vexlobot.com)
